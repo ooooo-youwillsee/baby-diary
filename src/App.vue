@@ -14,7 +14,7 @@ import StatsView from "./views/StatsView.vue";
 import TimelineView from "./views/TimelineView.vue";
 
 const { dialog, showDialog, closeDialog } = useDialog();
-const { canInstall, installApp } = usePwaInstall();
+const { canInstall, installApp } = usePwaInstall(showDialog);
 const diary = useBabyDiary(showDialog);
 
 const activeMenuItem = computed(() => menuItems.find((item) => item.key === diary.activeMenu.value) || menuItems[0]);
