@@ -3,8 +3,8 @@
   font-family:
     Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     "Microsoft YaHei", sans-serif;
-  background: #fff7f4;
-  color: #342b2d;
+  background: #d9f0fb;
+  color: #22333b;
 }
 
 * {
@@ -40,8 +40,8 @@ button:disabled {
   margin: 0 auto;
   padding: 14px 14px 92px;
   background:
-    radial-gradient(circle at 16% 0%, #ffe5d9 0 110px, transparent 111px),
-    linear-gradient(180deg, #fff3ef 0%, #fffaf7 42%, #f7fbf7 100%);
+    radial-gradient(circle at 16% 0%, #c8eaf8 0 112px, transparent 113px),
+    linear-gradient(180deg, #d9f0fb 0%, #f6fcff 46%, #f2fbf7 100%);
 }
 
 .app-topbar {
@@ -58,7 +58,7 @@ button:disabled {
 
 .eyebrow {
   margin: 0 0 4px;
-  color: #bb7d70;
+  color: #4f86a0;
   font-size: 0.76rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -73,20 +73,20 @@ p {
 
 h1 {
   margin-bottom: 0;
-  color: #49383a;
+  color: #243945;
   font-size: 1.8rem;
   line-height: 1;
 }
 
 h2 {
   margin: 0 0 5px;
-  color: #49383a;
+  color: #243945;
   font-size: 1.45rem;
 }
 
 h3 {
   margin-bottom: 0;
-  color: #49383a;
+  color: #243945;
   font-size: 1.05rem;
 }
 
@@ -102,10 +102,10 @@ h3 {
 .entry,
 .empty,
 .stat-card {
-  border: 1px solid #f1ddd5;
+  border: 1px solid #c9e7f3;
   border-radius: 18px;
   background: rgb(255 255 255 / 0.9);
-  box-shadow: 0 10px 24px rgb(171 118 104 / 0.09);
+  box-shadow: 0 10px 24px rgb(62 132 164 / 0.09);
 }
 
 .baby-hero {
@@ -114,13 +114,13 @@ h3 {
   gap: 14px;
   padding: 18px;
   background:
-    linear-gradient(135deg, rgb(255 229 216 / 0.92), rgb(255 255 255 / 0.94)),
+    linear-gradient(135deg, rgb(207 236 249 / 0.95), rgb(255 255 255 / 0.94)),
     #fff;
 }
 
 .baby-hero p:last-child {
   margin-bottom: 0;
-  color: #806866;
+  color: #527180;
   line-height: 1.5;
 }
 
@@ -131,7 +131,7 @@ h3 {
   height: 62px;
   place-items: center;
   border-radius: 50%;
-  background: #ff9f8d;
+  background: #69b9df;
   color: #fff;
   font-size: 1.8rem;
   font-weight: 900;
@@ -151,8 +151,8 @@ h3 {
   border: 0;
   border-radius: 18px;
   background: #fff;
-  color: #49383a;
-  box-shadow: 0 8px 20px rgb(171 118 104 / 0.1);
+  color: #243945;
+  box-shadow: 0 8px 20px rgb(62 132 164 / 0.1);
 }
 
 .quick-record-grid span,
@@ -162,8 +162,8 @@ h3 {
   height: 30px;
   place-items: center;
   border-radius: 50%;
-  background: #fff0ea;
-  color: #d46f61;
+  background: #e7f6fc;
+  color: #2f91bd;
   font-weight: 900;
 }
 
@@ -185,7 +185,7 @@ h3 {
 .stat-card span {
   display: block;
   margin-bottom: 8px;
-  color: #806866;
+  color: #527180;
   font-size: 0.86rem;
 }
 
@@ -235,7 +235,7 @@ form,
 label {
   display: grid;
   gap: 7px;
-  color: #6f5c5d;
+  color: #435f6d;
   font-size: 0.9rem;
   font-weight: 750;
 }
@@ -245,10 +245,10 @@ select,
 textarea {
   width: 100%;
   min-width: 0;
-  border: 1px solid #efd8d0;
+  border: 1px solid #c7e4f0;
   border-radius: 14px;
   background: #fff;
-  color: #342b2d;
+  color: #22333b;
 }
 
 input,
@@ -280,15 +280,15 @@ textarea {
 
 .primary-button {
   border: 0;
-  background: #ff836f;
+  background: #4caed8;
   color: #fff;
 }
 
 .ghost-button,
 .install-button {
-  border: 1px solid #f0cfc5;
+  border: 1px solid #b9ddec;
   background: #fff;
-  color: #b25f54;
+  color: #2d7fa5;
 }
 
 .tool-row {
@@ -300,7 +300,7 @@ textarea {
 .report,
 .muted,
 .meta {
-  color: #806866;
+  color: #527180;
 }
 
 .report {
@@ -310,7 +310,7 @@ textarea {
 
 .metric-line {
   margin: 14px 0 0;
-  color: #49383a;
+  color: #243945;
   font-size: 1.15rem;
   font-weight: 900;
 }
@@ -339,17 +339,17 @@ textarea {
   flex: 0 0 auto;
   min-height: 36px;
   padding: 0 13px;
-  border: 1px solid #f0d9d2;
+  border: 1px solid #c9e7f3;
   border-radius: 999px;
   background: #fff;
-  color: #806866;
+  color: #527180;
   font-weight: 800;
 }
 
 .tabs button.active {
-  border-color: #ff9f8d;
-  background: #fff0ea;
-  color: #c75f53;
+  border-color: #69b9df;
+  background: #e7f6fc;
+  color: #247da7;
 }
 
 .entries {
@@ -379,7 +379,7 @@ textarea {
 .entry-head span {
   display: block;
   margin-bottom: 5px;
-  color: #9a7a78;
+  color: #6d8792;
   font-size: 0.82rem;
 }
 
@@ -392,8 +392,8 @@ textarea {
   flex: 0 0 auto;
   padding: 4px 9px;
   border-radius: 999px;
-  background: #fff0ea;
-  color: #c75f53;
+  background: #e7f6fc;
+  color: #247da7;
   font-size: 0.78rem;
   font-style: normal;
   font-weight: 850;
@@ -416,7 +416,7 @@ textarea {
   padding: 0;
   border: 0;
   background: transparent;
-  color: #b25f54;
+  color: #2d7fa5;
   font-weight: 850;
 }
 
@@ -425,7 +425,7 @@ textarea {
 }
 
 .text-button.danger {
-  color: #bc5a5a;
+  color: #b65a67;
 }
 
 .bottom-tabs {
@@ -438,10 +438,10 @@ textarea {
   grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 4px;
   padding: 8px;
-  border: 1px solid #f0d9d2;
+  border: 1px solid #c9e7f3;
   border-radius: 24px;
   background: rgb(255 255 255 / 0.94);
-  box-shadow: 0 14px 36px rgb(171 118 104 / 0.18);
+  box-shadow: 0 14px 36px rgb(62 132 164 / 0.18);
   backdrop-filter: blur(16px);
 }
 
@@ -453,18 +453,18 @@ textarea {
   border: 0;
   border-radius: 18px;
   background: transparent;
-  color: #9a7a78;
+  color: #6d8792;
   font-size: 0.74rem;
   font-weight: 800;
 }
 
 .bottom-tabs button.active {
-  background: #fff0ea;
-  color: #c75f53;
+  background: #e7f6fc;
+  color: #247da7;
 }
 
 .bottom-tabs button.active span {
-  background: #ff9f8d;
+  background: #69b9df;
   color: #fff;
 }
 
@@ -475,16 +475,16 @@ textarea {
   display: grid;
   place-items: center;
   padding: 18px;
-  background: rgb(52 43 45 / 0.38);
+  background: rgb(34 51 59 / 0.38);
 }
 
 .dialog {
   width: min(100%, 360px);
   padding: 20px;
-  border: 1px solid #f1ddd5;
+  border: 1px solid #c9e7f3;
   border-radius: 18px;
-  background: #fffefc;
-  box-shadow: 0 20px 50px rgb(52 43 45 / 0.18);
+  background: #fbfeff;
+  box-shadow: 0 20px 50px rgb(34 51 59 / 0.18);
 }
 
 .dialog h3 {
@@ -493,7 +493,7 @@ textarea {
 
 .dialog p {
   margin-bottom: 18px;
-  color: #806866;
+  color: #527180;
   line-height: 1.6;
 }
 
@@ -505,9 +505,9 @@ textarea {
   .app-shell {
     min-height: calc(100vh - 36px);
     margin-block: 18px;
-    border: 1px solid #f0d9d2;
+    border: 1px solid #c9e7f3;
     border-radius: 30px;
-    box-shadow: 0 24px 70px rgb(171 118 104 / 0.14);
+    box-shadow: 0 24px 70px rgb(62 132 164 / 0.14);
   }
 }
 
