@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="Baby Diary icon">
+  <rect width="180" height="180" rx="40" fill="#6c8f7c"/>
+  <circle cx="90" cy="78" r="38" fill="#fffaf1"/>
+  <path fill="#24342d" d="M68 81a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm44 0a7 7 0 1 0 0-14 7 7 0 0 0 0 14Zm-36 20c10 9 20 9 29 0a6 6 0 0 1 8 8c-14 13-31 13-45 0a6 6 0 0 1 8-8Z"/>
+  <path fill="#fffaf1" d="M48 132c9-17 23-25 42-25s33 8 42 25c3 6-1 14-9 14H57c-8 0-12-8-9-14Z"/>
+</svg>
