@@ -25,29 +25,31 @@ defineProps({
   <section class="view-stack">
     <StatsGrid :items="dashboard" />
     <div class="overview-grid">
-      <article class="panel">
-        <p class="eyebrow">Growth</p>
-        <h3>最新成长</h3>
-        <p v-if="latestGrowth" class="metric-line">
-          {{ latestGrowth.meta.height || "-" }} cm / {{ latestGrowth.meta.weight || "-" }} kg / 头围 {{ latestGrowth.meta.head || "-" }} cm
-        </p>
-        <p v-else class="muted">还没有成长记录</p>
-      </article>
-      <article class="panel">
-        <p class="eyebrow">Types</p>
-        <h3>分类统计</h3>
-        <ul class="mini-list">
-          <li v-for="item in typeStats" :key="item.label"><span>{{ item.label }}</span><strong>{{ item.count }} 条</strong></li>
-        </ul>
-      </article>
-      <article class="panel wide">
-        <p class="eyebrow">Monthly</p>
-        <h3>月度摘要</h3>
-        <ul class="mini-list">
-          <li v-for="[month, count] in monthSummary" :key="month"><span>{{ month }}</span><strong>{{ count }} 条</strong></li>
-          <li v-if="monthSummary.length === 0" class="muted">暂无记录</li>
-        </ul>
-      </article>
+      <van-cell-group inset class="panel">
+        <van-cell>
+          <template #title>
+            <p class="eyebrow">Growth</p>
+            <h3>最新成长</h3>
+          </template>
+          <template #label>
+            <p v-if="latestGrowth" class="metric-line">
+              {{ latestGrowth.meta.height || "-" }} cm / {{ latestGrowth.meta.weight || "-" }} kg / 头围 {{ latestGrowth.meta.head || "-" }} cm
+            </p>
+            <van-empty v-else image-size="64" description="还没有成长记录" />
+          </template>
+        </van-cell>
+      </van-cell-group>
+
+      <van-cell-group inset class="panel">
+        <van-cell title="分类统计" label="Types" />
+        <van-cell v-for="item in typeStats" :key="item.label" :title="item.label" :value="`${item.count} 条`" />
+      </van-cell-group>
+
+      <van-cell-group inset class="panel wide">
+        <van-cell title="月度摘要" label="Monthly" />
+        <van-cell v-for="[month, count] in monthSummary" :key="month" :title="month" :value="`${count} 条`" />
+        <van-empty v-if="monthSummary.length === 0" image-size="64" description="暂无记录" />
+      </van-cell-group>
     </div>
   </section>
 </template>

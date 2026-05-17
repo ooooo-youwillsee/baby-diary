@@ -29,23 +29,30 @@ defineEmits(["edit", "remove"]);
 </script>
 
 <template>
-  <ol class="entries" :class="{ compact }">
-    <li v-if="records.length === 0" class="empty">{{ emptyText }}</li>
-    <li v-for="record in records" :key="record.id" class="entry">
-      <div class="entry-head">
-        <div>
-          <span>{{ formatDate(record.dateTime) }}</span>
-          <strong>{{ record.title }}</strong>
-        </div>
-        <em>{{ typeLabelMap[record.type] }}</em>
-      </div>
-      <p v-if="describeRecord" class="meta">{{ describeRecord(record) }}</p>
-      <p>{{ record.note }}</p>
-      <p v-if="record.mediaIds?.length" class="meta">附件 {{ record.mediaIds.length }} 个，已随 ZIP 备份。</p>
-      <div v-if="showActions" class="entry-actions">
-        <button class="text-button" type="button" @click="$emit('edit', record)">编辑</button>
-        <button class="text-button danger" type="button" @click="$emit('remove', record)">删除</button>
-      </div>
-    </li>
-  </ol>
+  <van-empty v-if="records.length === 0" class="empty" :description="emptyText" />
+  <div v-else class="entries" :class="{ compact }">
+    <van-cell-group
+      v-for="record in records"
+      :key="record.id"
+      inset
+      class="entry"
+    >
+      <van-cell :title="record.title" :label="formatDate(record.dateTime)">
+        <template #value>
+          <van-tag type="primary" plain>{{ typeLabelMap[record.type] }}</van-tag>
+        </template>
+      </van-cell>
+      <van-cell v-if="describeRecord" :label="describeRecord(record)" />
+      <van-cell v-if="record.note" :label="record.note" />
+      <van-cell v-if="record.mediaIds?.length" :label="`附件 ${record.mediaIds.length} 个，已随 ZIP 备份。`" />
+      <van-cell v-if="showActions">
+        <template #title>
+          <div class="entry-actions">
+            <van-button size="small" plain type="primary" icon="edit" @click="$emit('edit', record)">编辑</van-button>
+            <van-button size="small" plain type="danger" icon="delete-o" @click="$emit('remove', record)">删除</van-button>
+          </div>
+        </template>
+      </van-cell>
+    </van-cell-group>
+  </div>
 </template>

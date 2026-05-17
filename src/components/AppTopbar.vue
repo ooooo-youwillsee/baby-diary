@@ -19,6 +19,8 @@ defineEmits(["install"]);
       <p class="eyebrow">Baby Diary PWA</p>
       <h1>{{ activeMenuItem.label }}</h1>
     </div>
-    <button v-if="canInstall" class="install-button" type="button" @click="$emit('install')">安装</button>
+    <van-button v-if="canInstall" type="primary" size="small" round icon="down" @click="$emit('install')">
+      安装
+    </van-button>
   </header>
 </template>
