@@ -1,4 +1,12 @@
 <script setup>
+const iconMap = {
+  overview: "wap-home-o",
+  records: "edit",
+  timeline: "photo-o",
+  stats: "bar-chart-o",
+  profile: "manager-o"
+};
+
 defineProps({
   items: {
     type: Array,
@@ -14,16 +22,20 @@ defineEmits(["switch-menu"]);
 </script>
 
 <template>
-  <nav class="bottom-tabs" aria-label="底部菜单">
-    <button
+  <van-tabbar
+    :model-value="activeMenu"
+    class="bottom-tabs"
+    safe-area-inset-bottom
+    aria-label="底部导航"
+    @change="$emit('switch-menu', $event)"
+  >
+    <van-tabbar-item
       v-for="item in items"
       :key="item.key"
-      type="button"
-      :class="{ active: activeMenu === item.key }"
-      @click="$emit('switch-menu', item.key)"
+      :name="item.key"
+      :icon="iconMap[item.key]"
     >
-      <span>{{ item.label.slice(0, 1) }}</span>
-      <strong>{{ item.label }}</strong>
-    </button>
-  </nav>
+      {{ item.label }}
+    </van-tabbar-item>
+  </van-tabbar>
 </template>

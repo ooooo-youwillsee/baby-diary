@@ -26,32 +26,31 @@ defineEmits(["update:activeType", "update:keyword", "edit-record", "remove-recor
 
 <template>
   <section class="view-stack">
-    <div class="panel">
+    <div class="panel timeline-filter">
       <div class="section-heading">
         <div>
           <p class="eyebrow">Search</p>
           <h3>筛选记录</h3>
         </div>
-        <input
-          :value="keyword"
-          class="search-input"
-          type="search"
-          placeholder="搜索记录"
-          @input="$emit('update:keyword', $event.target.value)"
-        />
       </div>
-      <nav class="tabs" aria-label="记录筛选">
-        <button type="button" :class="{ active: activeType === 'all' }" @click="$emit('update:activeType', 'all')">全部</button>
-        <button
-          v-for="type in recordTypes"
-          :key="type.value"
-          type="button"
-          :class="{ active: activeType === type.value }"
-          @click="$emit('update:activeType', type.value)"
-        >
-          {{ type.label }}
-        </button>
-      </nav>
+
+      <van-search
+        :model-value="keyword"
+        shape="round"
+        placeholder="搜索记录"
+        @update:model-value="$emit('update:keyword', $event)"
+      />
+
+      <van-tabs
+        :active="activeType"
+        shrink
+        swipeable
+        class="record-tabs"
+        @update:active="$emit('update:activeType', $event)"
+      >
+        <van-tab title="全部" name="all" />
+        <van-tab v-for="type in recordTypes" :key="type.value" :title="type.label" :name="type.value" />
+      </van-tabs>
     </div>
 
     <RecordList

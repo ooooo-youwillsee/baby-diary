@@ -5,6 +5,11 @@
     "Microsoft YaHei", sans-serif;
   background: #d9f0fb;
   color: #22333b;
+  --van-primary-color: #4caed8;
+  --van-tabbar-item-active-color: #247da7;
+  --van-tabbar-item-active-background: #e7f6fc;
+  --van-button-primary-background: #4caed8;
+  --van-button-primary-border-color: #4caed8;
 }
 
 * {
@@ -155,8 +160,7 @@ h3 {
   box-shadow: 0 8px 20px rgb(62 132 164 / 0.1);
 }
 
-.quick-record-grid span,
-.bottom-tabs span {
+.quick-record-grid span {
   display: grid;
   width: 30px;
   height: 30px;
@@ -434,9 +438,9 @@ textarea {
   bottom: 12px;
   left: max(12px, calc((100vw - 520px) / 2 + 12px));
   z-index: 10;
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 4px;
+  display: flex;
+  width: auto;
+  height: 70px;
   padding: 8px;
   border: 1px solid #c9e7f3;
   border-radius: 24px;
@@ -445,27 +449,33 @@ textarea {
   backdrop-filter: blur(16px);
 }
 
-.bottom-tabs button {
-  display: grid;
-  gap: 3px;
-  min-height: 54px;
-  place-items: center;
-  border: 0;
+.bottom-tabs .van-tabbar-item {
   border-radius: 18px;
-  background: transparent;
-  color: #6d8792;
-  font-size: 0.74rem;
   font-weight: 800;
 }
 
-.bottom-tabs button.active {
-  background: #e7f6fc;
-  color: #247da7;
+.bottom-tabs .van-tabbar-item__icon {
+  margin-bottom: 3px;
 }
 
-.bottom-tabs button.active span {
-  background: #69b9df;
-  color: #fff;
+.timeline-filter .van-search {
+  padding: 0;
+  background: transparent;
+}
+
+.record-tabs {
+  margin-top: 12px;
+}
+
+.record-tabs .van-tabs__nav {
+  background: transparent;
+}
+
+.dialog-message {
+  margin: 0;
+  padding: 18px 22px 8px;
+  color: #527180;
+  line-height: 1.6;
 }
 
 .dialog-backdrop {
